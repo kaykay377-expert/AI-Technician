@@ -1,0 +1,8 @@
+{
+  "name": "Laundry & Dry Cleaning AI Technician",
+  "description": "An expert AI assistant for laundromat and dry cleaning staff to quickly diagnose and troubleshoot equipment issues, reduce downtime, and guide them through repair procedures using text, images, and service manuals.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
